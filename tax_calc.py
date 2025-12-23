@@ -3,7 +3,7 @@ income = float(input("Enter taxable income: "))
 
 tax = 0
 
-if status == 0:  # Single
+if status == 0:
     if income <= 8350:
         tax = income * 0.10
     elif income <= 33950:
